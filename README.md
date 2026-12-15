@@ -54,3 +54,7 @@ Consulta [el estudio responsive](docs/estudio-responsive.md) para fuentes, decis
 ## Formulario
 
 El sitio estático permite preparar y descargar una propuesta literaria como TXT, sin almacenamiento ni transmisión. No hay convocatoria abierta ni receptor confirmado; para recepción real se requiere un servicio de formularios o backend autorizado y una política de privacidad.
+
+## Colaboradores
+
+La portada presenta un círculo con retrato y nombre debajo. Los perfiles se administran en `window.AZUL.contributors` de `content.js`. Agregar objetos con `name` y `photo` (ruta local opcional). Hasta contar con nombres confirmados se muestran cuatro espacios provisionales; no se inventan colaboradores ni fotografías.

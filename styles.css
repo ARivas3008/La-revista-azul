@@ -65,3 +65,14 @@
 @media(min-width:64rem){.home-nav{display:flex!important}.identity-hero{margin-top:24px}.identity-mark>span{font-size:clamp(100px,15vw,200px)}.home-cover{max-width:310px}.home-block{padding-inline:24px}.identity-hero{min-height:390px}.identity-copy h1{max-width:15ch}.contributor-row{flex-wrap:nowrap}}
 @media(max-width:39.99rem){.identity-hero{margin-top:10px;padding:28px 20px 30px}.identity-copy h1{font-size:clamp(35px,9.3vw,49px)}.home-cover{max-width:210px}.edition-layout{grid-template-columns:minmax(0,1fr)}.edition-copy h2{font-size:45px}.block-label{font-size:10px}.contributor-row{gap:4px}.form-block{padding-bottom:0}}
 @media print{.identity-hero{background:white;color:black}.identity-copy .kicker,.identity-copy>p:not(.kicker){color:black}.identity-mark,.identity-link,.proposal-form{display:none}}
+
+/* V5.1: colaboradores con retrato circular y nombre, sin tarjetas. */
+.contributor-section h2{font-size:clamp(36px,6vw,57px);line-height:1.05;margin:0 0 28px;text-align:center}
+.contributor-grid{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px;max-width:960px;justify-items:center}
+.contributor-profile{width:100%;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.contributor-avatar{width:clamp(90px,27vw,142px);aspect-ratio:1;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#f1f4fc;border:1px solid #d1daf5;color:#1748c9}
+.contributor-avatar img,.contributor-avatar svg{display:block;width:100%;height:100%;object-fit:cover}
+.contributor-avatar svg{width:73%;height:73%;align-self:end}
+.contributor-profile h3{font:600 16px/1.4 var(--sans);letter-spacing:0;overflow-wrap:anywhere;max-width:20ch}
+.contributor-caption{text-align:center;color:var(--muted);font-size:12px;line-height:1.5;margin-top:23px}
+@media(min-width:40rem){.contributor-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}.contributor-avatar{width:clamp(105px,15vw,150px)}.contributor-profile h3{font-size:17px}}

@@ -14,3 +14,6 @@ articles:[
 
 // Añade futuras ediciones aquí; la primera de la lista es la actual.
 window.AZUL.issues = [{...window.AZUL.issue, articleIds: window.AZUL.articles.map(a=>a.id)}];
+
+// Perfiles reales: añadir {name:"Nombre completo", photo:"assets/colaboradores/nombre.jpg"} al confirmar nombre y retrato.
+window.AZUL.contributors = [];
