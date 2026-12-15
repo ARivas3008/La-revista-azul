@@ -3,7 +3,7 @@
 Revista literaria digital en español. **Edición piloto**, no una publicación oficial todavía.
 
 ## Sitio
-- Portada centrada en la revista actual, cubierta tipográfica y lecturas sin duplicación.
+- Portada institucional con presentación de la revista, edición actual, colaboradores, información y formulario de propuestas. El formulario descarga un borrador local y no envía información.
 - Revista actual, todas las revistas y biblioteca general de textos como vistas independientes.
 - Secciones de poesía, narrativa, ensayo, crítica y artes.
 - Lectura de artículos, archivo de números, información editorial, colaboraciones y créditos.
@@ -35,7 +35,7 @@ En Settings → Pages, selecciona **Deploy from a branch**, rama **main**, carpe
 - [The Paris Review](https://www.theparisreview.org/): número actual, archivo, géneros y firmas.
 - [Letras Libres](https://letraslibres.com/): jerarquía de titulares, piezas recientes, sumarios y navegación por géneros.
 
-Identidad v4: diseño editorial mobile-first, blanco, azul cobalto y negro; cubierta SVG escalable y navegación principal siempre visible.
+Identidad v5: portada institucional, azul, blanco y negro; presentación, edición actual, colaboradores, información editorial, formulario y footer.
 
 ## Recursos y derechos
 
@@ -47,6 +47,10 @@ Identidad v4: diseño editorial mobile-first, blanco, azul cobalto y negro; cubi
 
 Aprobar los textos y la identidad, establecer equipo editorial y correo, acordar normas y fechas de colaboración, habilitar Pages y comprobar visualmente en navegadores de escritorio y móvil. No se simulan registros, suscripciones ni recepción de manuscritos.
 
-## Adaptación v4
+## Adaptación v5
 
 Consulta [el estudio responsive](docs/estudio-responsive.md) para fuentes, decisiones y alcance de validación.
+
+## Formulario
+
+El sitio estático permite preparar y descargar una propuesta literaria como TXT, sin almacenamiento ni transmisión. No hay convocatoria abierta ni receptor confirmado; para recepción real se requiere un servicio de formularios o backend autorizado y una política de privacidad.

@@ -30,3 +30,7 @@ Se probó un prototipo de maquetación en Chromium con las mismas reglas CSS y e
 ## Antes de futuras versiones
 
 Estudiar referencias según el cambio, documentar criterios, probar maquetación en diferentes tamaños, integrar conservando datos, verificar rutas y revisar el despliegue.
+
+## V5: jerarquía de la portada institucional
+
+Referencias adicionales consultadas: [Literal Magazine](https://literalmagazine.com/about/) (presentación y propósito), [World Literature Today](https://worldliteraturetoday.org/) (edición actual), [The Plentitudes](https://www.theplentitudes.com/) (colaboradores y autores) y [guía de envíos de World Literature Today](https://worldliteraturetoday.org/submission-guidelines) (separar orientaciones de recepción real). El orden solicitado por el propietario prevalece: presentación, carátula y título del número actual, colaboradores, información, formulario, footer. La hemeroteca y la biblioteca se mantienen separadas. La página no inventa colaboradores y el formulario funciona como borrador descargable, no como recepción efectiva.
