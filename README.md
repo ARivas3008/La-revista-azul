@@ -3,7 +3,8 @@
 Revista literaria digital en español. **Edición piloto**, no una publicación oficial todavía.
 
 ## Sitio
-- Portada editorial: pieza principal, sumario, selección de lecturas y cubierta de la edición.
+- Portada centrada en la revista actual, cubierta tipográfica y lecturas sin duplicación.
+- Revista actual, todas las revistas y biblioteca general de textos como vistas independientes.
 - Secciones de poesía, narrativa, ensayo, crítica y artes.
 - Lectura de artículos, archivo de números, información editorial, colaboraciones y créditos.
 - Buscador local por título, autor, género y contenido.
@@ -25,7 +26,7 @@ En Settings → Pages, selecciona **Deploy from a branch**, rama **main**, carpe
 
 ## Editar contenido
 
-`content.js` contiene las categorías, los textos y los datos del número piloto. Cada artículo tiene un identificador único, categoría, título, autor, entradilla y párrafos. Los textos originales de muestra están identificados explícitamente; sustituirlos por originales aprobados antes del lanzamiento. El archivo y la portada del piloto están preparados para el número 01; al incorporar nuevas ediciones, extender el modelo de números y las rutas.
+`content.js` contiene las categorías, los textos y los datos del número piloto. Cada artículo tiene un identificador único, categoría, título, autor, entradilla y párrafos. Los textos originales de muestra están identificados explícitamente; sustituirlos por originales aprobados antes del lanzamiento. Añade cada edición a `window.AZUL.issues` con número, título, fecha, descripción y `articleIds`. El primer elemento de la lista es la edición actual; la hemeroteca muestra todas las ediciones. Cada artículo conserva un identificador único.
 
 `styles.css` contiene la retícula, los colores y las reglas de adaptación. `app.js` gestiona las vistas y el buscador. `index.html` contiene la estructura global.
 
@@ -34,7 +35,7 @@ En Settings → Pages, selecciona **Deploy from a branch**, rama **main**, carpe
 - [The Paris Review](https://www.theparisreview.org/): número actual, archivo, géneros y firmas.
 - [Letras Libres](https://letraslibres.com/): jerarquía de titulares, piezas recientes, sumarios y navegación por géneros.
 
-Identidad propia: papel marfil, tinta azul, serif editorial, filetes, retícula asimétrica, cubierta rectangular, sin tarjetas redondeadas ni gradientes decorativos.
+Identidad v2: blanco puro, azul cobalto y negro; jerarquía editorial sobria, cubierta tipográfica vectorial local, columnas alineadas, sin tarjetas redondeadas ni gradientes decorativos.
 
 ## Recursos y derechos
 
