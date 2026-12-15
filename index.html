@@ -1,20 +1,21 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="La Revista Azul. Literatura, crítica y artes. Una revista de lectura y creación en lengua española.">
 <meta name="theme-color" content="#ffffff"><title>La Revista Azul — Literatura, crítica y artes</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="masthead shell">
-<div class="brandbar"><a href="#/" class="wordmark" aria-label="La Revista Azul, inicio">La Revista <em>Azul</em><span>.</span></a><div class="brand-description">Revista literaria<br>Literatura, crítica y artes</div><button type="button" id="search-toggle" aria-expanded="false" aria-controls="search-panel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Buscar</span></button></div>
-<nav aria-label="Navegación principal" class="nav"><a href="#/">Inicio</a><a href="#/actual">Revista actual</a><a href="#/archivo">Todas las revistas</a><a href="#/lecturas">Todos los textos</a><a href="#/revista">Nosotros</a><a href="#/colabora">Colabora</a></nav>
+<div class="brandbar"><a href="#/" class="wordmark" aria-label="La Revista Azul, inicio">La Revista <em>Azul</em><span>.</span></a><div class="brand-description">Revista literaria<br>Literatura, crítica y artes</div><button type="button" id="search-toggle" aria-label="Buscar textos" aria-expanded="false" aria-controls="search-panel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Buscar</span></button><button type="button" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav" hidden><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span>Menú</span></button></div>
+<nav id="main-nav" aria-label="Navegación principal" class="nav"><a href="#/">Inicio</a><a href="#/actual">Revista actual</a><a href="#/archivo">Todas las revistas</a><a href="#/lecturas">Todos los textos</a><a href="#/revista">Nosotros</a><a href="#/colabora">Colabora</a></nav>
+<nav class="mobile-shortcuts" aria-label="Accesos a ediciones"><a href="#/actual">Revista actual</a><a href="#/archivo">Todas las revistas</a><a href="#/lecturas">Textos</a></nav>
 <div id="search-panel" hidden><form id="search-form" role="search"><label for="search-input">Buscar en la revista</label><div class="search-row"><input id="search-input" type="search" placeholder="Título, autor o tema…" required><button type="submit">Buscar</button></div></form></div>
 </header>
 <main id="contenido" class="shell" tabindex="-1"><noscript><p>Activa JavaScript para recorrer la edición y sus textos.</p></noscript><div id="view"></div></main>
 <footer class="footer"><div class="shell footer-grid"><div><a href="#/" class="footer-brand">La Revista <em>Azul.</em></a><p>Literatura, crítica y artes.</p><small>Proyecto editorial independiente · Edición piloto</small></div><div><h2>La publicación</h2><a href="#/revista">Quiénes somos</a><a href="#/colabora">Colaboraciones</a><a href="#/actual">Revista actual</a><a href="#/archivo">Todas las revistas</a></div><div><h2>Lecturas</h2><a href="#/lecturas">Todos los textos</a><a href="#/seccion/poesia">Poesía</a><a href="#/seccion/narrativa">Narrativa</a><a href="#/seccion/ensayo">Ensayo</a></div></div><div class="shell footer-bottom"><span>© La Revista Azul</span><a href="#/creditos">Créditos y fuentes</a><a href="#/">Volver a la portada ↑</a></div></footer>
-<script src="content.js" defer></script><script src="app.js" defer></script>
+<script src="content.js" defer></script><script src="app.js?v=3" defer></script>
 </body></html>

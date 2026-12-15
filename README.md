@@ -35,14 +35,20 @@ En Settings → Pages, selecciona **Deploy from a branch**, rama **main**, carpe
 - [The Paris Review](https://www.theparisreview.org/): número actual, archivo, géneros y firmas.
 - [Letras Libres](https://letraslibres.com/): jerarquía de titulares, piezas recientes, sumarios y navegación por géneros.
 
-Identidad v2: blanco puro, azul cobalto y negro; jerarquía editorial sobria, cubierta tipográfica vectorial local, columnas alineadas, sin tarjetas redondeadas ni gradientes decorativos.
+Identidad v3: blanco puro, azul cobalto y negro; jerarquía editorial sobria, cubierta tipográfica vectorial local, columnas alineadas, sin tarjetas redondeadas ni gradientes decorativos.
 
 ## Recursos y derechos
 
 - Katsushika Hokusai, *La gran ola de Kanagawa*, ca. 1829–1833. Art Institute of Chicago / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Great_Wave_off_Kanagawa.png), CC0. La imagen se carga desde Wikimedia; el recurso no está alojado localmente todavía.
 - Gustavo Adolfo Bécquer, *Rima XXI*, dominio público.
-- Libre Baskerville, Source Serif 4 e Inter se cargan mediante Google Fonts; existen alternativas locales Georgia y Arial.
+- DM Sans y Source Serif 4 se cargan mediante Google Fonts; existen alternativas locales Georgia y Arial.
 
 ## Antes del lanzamiento
 
 Aprobar los textos y la identidad, establecer equipo editorial y correo, acordar normas y fechas de colaboración, habilitar Pages y comprobar visualmente en navegadores de escritorio y móvil. No se simulan registros, suscripciones ni recepción de manuscritos.
+
+## Adaptación v3
+
+- Android y móviles hasta 760 px: menú desplegable accesible, accesos directos a las tres bibliotecas, una columna, controles de 44–48 px, lectura fluida.
+- Tablets de 761 a 1023 px: dos columnas de textos; PC desde 1024 px: tres columnas y portada editorial en dos columnas.
+- Cubierta de escala proporcional, búsqueda con teclado y compatibilidad con orientación horizontal. Probar 320, 360, 412, 768, 1024, 1366 y 1920 px. Los cambios no alteran el corpus ni las rutas.
